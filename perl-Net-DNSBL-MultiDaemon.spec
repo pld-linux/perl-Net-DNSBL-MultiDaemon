@@ -9,12 +9,12 @@
 Summary:	Net::DNSBL::MultiDaemon - multi DNSBL prioritization
 Summary(pl.UTF-8):	Net::DNSBL::MultiDaemon - obsługa wielu DNSBL z priorytetami
 Name:		perl-Net-DNSBL-MultiDaemon
-Version:	0.29
+Version:	0.39
 Release:	1
 License:	GPL v2+
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Net/Net-DNSBL-MultiDaemon-%{version}.tar.gz
-# Source0-md5:	b8b22bb6cf63002e0bf13bbca6da4b61
+# Source0-md5:	a6df6c81c03329b34c782759a3fd6a09
 URL:		http://search.cpan.org/dist/Net-DNSBL-MultiDaemon/
 BuildRequires:	perl-devel >= 1:5.8.0
 BuildRequires:	rpm-perlprov >= 4.1-13
